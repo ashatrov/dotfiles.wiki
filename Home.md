@@ -1,6 +1,11 @@
 Original: https://www.matthowlett.com/notes/2015/08/01/coreos-swap.html
 Note: (it is better to create cloud-config and run this service automatically)
 
+```
+update_engine_client -check_for_update
+sudo reboot
+```
+
 Put the following in `/etc/systemd/system/swapon.service`
 
 ```
